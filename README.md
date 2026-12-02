@@ -1,72 +1,74 @@
 # Cybersecurity Lab
 
-A personal learning portfolio documenting my transition into IT and my ongoing development in cybersecurity.
+Idiomas: [Português](./README.md) | [English](./README.en.md)
 
-My immediate goal is to build practical experience in IT support and operations. Over time, I plan to deepen my focus on defensive security, including Blue Team and Security Operations Center (SOC) fundamentals.
+Portfólio pessoal de estudos que documenta minha transição para a área de TI e meu desenvolvimento em cibersegurança.
 
-This repository brings together hands-on labs, technical notes, educational Python projects, and simulated case studies. The projects are for learning and portfolio demonstration; they are not production security products or independently audited assessments.
+Meu objetivo imediato é desenvolver competências práticas e ganhar experiência em suporte e operações de TI. No médio prazo, quero aprofundar meus estudos em segurança defensiva, especialmente fundamentos de Blue Team e operações de SOC (Centro de Operações de Segurança).
 
-## Selected Projects
+Este repositório reúne laboratórios práticos, notas técnicas, projetos educacionais em Python e estudos de caso simulados. Os projetos são voltados ao aprendizado e à apresentação de portfólio; não são produtos de segurança para produção nem avaliações auditadas de forma independente.
 
-### Blue Team, Logs, and Network Analysis
+## Projetos em destaque
 
-- [Python Log Analyzer](./security-tools/Python-log-analyzer/README.md) — analyzes sample Linux authentication logs, summarizes failed logins by source IP, and flags activity using a configurable threshold. This is a basic educational rule, not a SIEM or complete detection system.
-- [Python Network Traffic Analyzer](./security-tools/python-network-traffic-analyzer/README.md) — reads simulated PCAP files and summarizes protocols, addresses, ports, and DNS queries.
-- [Linux Logs and System Monitoring Lab](./linux/labs/linux-logs-and-monitoring.md) — practices Linux log discovery, SSH authentication event review, `journalctl` filtering, and service monitoring.
-- [Linux Users, Groups, and Permissions Lab](./linux/labs/users-and-permissions.md) — practices user and group administration, file permissions, SGID, and permission troubleshooting.
-- [ICMP and Wireshark Notes](./networking/redesnotas.md) — documents ICMP, `ping`, `tracert`, TTL, and packet inspection with Wireshark.
+### Blue Team, logs e análise de redes
 
-### Security Tools and Controlled Labs
+- [Analisador de logs em Python](./security-tools/Python-log-analyzer/README.md) — analisa logs Linux de autenticação de exemplo, resume falhas por endereço IP de origem e sinaliza atividade com um limite configurável. É uma regra educacional básica, não um SIEM nem um sistema completo de detecção.
+- [Analisador de tráfego de rede em Python](./security-tools/python-network-traffic-analyzer/README.md) — lê arquivos PCAP simulados e resume protocolos, endereços, portas e consultas DNS.
+- [Laboratório de logs e monitoramento Linux](./linux/labs/linux-logs-and-monitoring.md) — pratica a localização de logs, a revisão de eventos de autenticação SSH, filtros com `journalctl` e o monitoramento de serviços.
+- [Laboratório de usuários, grupos e permissões Linux](./linux/labs/users-and-permissions.md) — pratica administração de usuários e grupos, permissões de arquivos, SGID e investigação de problemas de acesso.
+- [Notas de ICMP e Wireshark](./networking/redesnotas.md) — documenta ICMP, `ping`, `tracert`, TTL e inspeção de pacotes com Wireshark.
 
-- [HeaderGuard](./security-tools/Header-Guard/README.md) — a Python command-line tool that checks six HTTP security headers and provides heuristic findings. It is an initial triage aid, not a full website security assessment.
-- [Hash Identifier](./security-tools/Identificador-Hash/README.md) — an educational tool that suggests possible hash formats from recognizable prefixes and string lengths. Length-based matches are candidates because multiple algorithms can share a length.
-- [Controlled Authentication Testing Lab](./DIO/simulacao-ataques-forca-bruta-dio/README.md) — documents authentication testing in an isolated VirtualBox lab with Kali Linux and Metasploitable 2, alongside [defensive mitigation notes](./DIO/simulacao-ataques-forca-bruta-dio/mitigacao.md).
-- [Malware and Defense Study](./DIO/estudo-malware-e-defesa-dio/README.md) — a conceptual study of ransomware and keylogger risks, focused on impact, prevention, and defense. Executable malware code is not included.
+### Ferramentas de segurança e laboratórios controlados
 
-### Security Case Studies
+- [HeaderGuard](./security-tools/Header-Guard/README.md) — ferramenta de linha de comando em Python que verifica seis cabeçalhos de segurança HTTP e apresenta resultados heurísticos. É um recurso inicial de triagem, não uma avaliação completa de segurança de sites.
+- [Identificador de hashes](./security-tools/Identificador-Hash/README.md) — ferramenta educacional que sugere possíveis formatos de hash a partir de prefixos reconhecíveis e comprimentos. Correspondências baseadas apenas no tamanho são possibilidades, pois algoritmos diferentes podem ter o mesmo comprimento.
+- [Laboratório controlado de testes de autenticação](./DIO/simulacao-ataques-forca-bruta-dio/README.md) — documenta testes de autenticação em um laboratório isolado no VirtualBox, com Kali Linux e Metasploitable 2, e inclui [notas de mitigação defensiva](./DIO/simulacao-ataques-forca-bruta-dio/mitigacao.md).
+- [Estudo de malware e defesa](./DIO/estudo-malware-e-defesa-dio/README.md) — estudo conceitual dos riscos de ransomware e keyloggers, com foco em impactos, prevenção e defesa. Não inclui código executável de malware.
 
-These exercises use simulated organizations and scenarios. They distinguish stated evidence from assumptions and open questions.
+### Estudos de caso de segurança
 
-- [Orion Health Services Ransomware Incident](./case-studies/orion-health-ransomware/README.md) — reviews response priorities and evidence gaps in a simulated incident.
-- [RetailNova Cybersecurity Risk Assessment](./case-studies/retailnova-risk-assesment/README.md) — practices risk identification, scoring, treatment, and documentation of missing evidence.
+Estes exercícios usam organizações e cenários simulados. Eles distinguem as evidências apresentadas das suposições e das perguntas ainda em aberto.
 
-## Repository Structure
+- [Incidente simulado de ransomware na Orion Health Services](./case-studies/orion-health-ransomware/README.md) — revisa prioridades de resposta e lacunas de evidência em um incidente simulado.
+- [Avaliação de riscos de cibersegurança da RetailNova](./case-studies/retailnova-risk-assesment/README.md) — pratica identificação e classificação de riscos, tratamentos e registro de informações ausentes.
 
-| Folder | Contents |
+## Estrutura do repositório
+
+| Pasta | Conteúdo |
 |---|---|
-| [linux/](./linux/) | Linux labs, command references, and administration exercises |
-| [networking/](./networking/) | Networking notes and packet-analysis exercises |
-| [security-tools/](./security-tools/) | Educational Python security and analysis projects |
-| [DIO/](./DIO/) | Projects completed as part of DIO learning activities |
-| [case-studies/](./case-studies/) | Simulated incident-response and risk-assessment exercises |
-| [python/](./python/) | Python learning exercises |
+| [linux/](./linux/) | Laboratórios, referências de comandos e exercícios de administração Linux |
+| [networking/](./networking/) | Notas de redes e exercícios de análise de pacotes |
+| [security-tools/](./security-tools/) | Projetos educacionais de segurança e análise em Python |
+| [DIO/](./DIO/) | Projetos realizados em atividades de aprendizado da DIO |
+| [case-studies/](./case-studies/) | Exercícios simulados de resposta a incidentes e avaliação de riscos |
+| [python/](./python/) | Exercícios de aprendizado de Python |
 
-## Skills I Am Practicing
+## Competências em desenvolvimento
 
-- **IT support foundations:** user-focused communication, troubleshooting, and documenting steps.
-- **Linux:** command-line use, users and groups, permissions, and system monitoring.
-- **Networking:** TCP/IP fundamentals, ICMP, Wireshark, and basic PCAP review.
-- **Python:** small command-line tools, file handling, and introductory log and network analysis.
-- **Defensive security:** authentication concepts, basic event review, security fundamentals, and mitigation practices.
-- **Lab tools:** VirtualBox, Wireshark, Nmap, Hydra, Medusa, and enum4linux in specific educational exercises.
+- **Fundamentos de suporte de TI:** comunicação com usuários, solução de problemas e documentação de etapas.
+- **Linux:** linha de comando, usuários e grupos, permissões e monitoramento do sistema.
+- **Redes:** fundamentos de TCP/IP, ICMP, Wireshark e análise básica de PCAP.
+- **Python:** pequenos programas de linha de comando, manipulação de arquivos e análise introdutória de logs e redes.
+- **Segurança defensiva:** conceitos de autenticação, revisão básica de eventos, fundamentos de segurança e práticas de mitigação.
+- **Ferramentas de laboratório:** VirtualBox, Wireshark, Nmap, Hydra, Medusa e enum4linux, usadas em exercícios educacionais específicos.
 
-These skills are at different stages of development and are practiced through the projects linked above.
+Essas competências estão em diferentes etapas de desenvolvimento e são praticadas nos projetos indicados acima.
 
-## Next Learning Goals
+## Próximos objetivos de estudo
 
-- Continue practicing Linux administration and log review.
-- Develop foundational incident investigation and detection skills.
-- Build familiarity with SIEM concepts and platforms through guided labs.
-- Continue developing Python projects for defensive security learning.
-- Study security frameworks and map observations to relevant techniques and controls.
+- Continuar praticando administração Linux e revisão de logs.
+- Desenvolver fundamentos de investigação de incidentes e detecção.
+- Conhecer conceitos e plataformas SIEM por meio de laboratórios guiados.
+- Continuar desenvolvendo projetos em Python para estudo de segurança defensiva.
+- Estudar frameworks de segurança e relacionar observações a técnicas e controles relevantes.
 
-## Responsible Use
+## Uso responsável
 
-Security testing is limited to isolated lab environments and systems for which I have explicit authorization. Example data is for educational use. Do not use these exercises against accounts, devices, networks, or services without permission.
+Os testes de segurança são limitados a laboratórios isolados e sistemas para os quais tenho autorização explícita. Os dados de exemplo são educacionais. Não use estes exercícios contra contas, dispositivos, redes ou serviços sem permissão.
 
-## Connect
+## Contato
 
 - [LinkedIn](https://www.linkedin.com/in/lucascalhiarana/)
-- [GitHub Profile](https://github.com/lucascalhiarana)
+- [Perfil no GitHub](https://github.com/lucascalhiarana)
 
-Some project documentation is in English and some is in Portuguese.
+Algumas documentações de projetos estão em português e outras em inglês.
