@@ -1,0 +1,14 @@
+TimestampUtc,EventId,Computer,TargetUser,LogonType,SourceIp,Status,AuthenticationPackage,ProcessName
+2026-12-02T01:12:04Z,4624,WS-014,marina,2,192.0.2.44,success,Negotiate,User32
+2026-12-02T02:41:12Z,4625,WS-014,marina,10,198.51.100.27,0xC000006D,Negotiate,User32
+2026-12-02T02:41:19Z,4625,WS-014,marina,10,198.51.100.27,0xC000006D,Negotiate,User32
+2026-12-02T02:41:37Z,4625,WS-014,marina,10,198.51.100.27,0xC000006D,Negotiate,User32
+2026-12-02T02:42:03Z,4625,WS-014,marina,10,198.51.100.27,0xC000006D,Negotiate,User32
+2026-12-02T02:43:26Z,4624,WS-014,marina,10,198.51.100.27,success,Negotiate,User32
+2026-12-02T02:46:10Z,4624,SRV-FS-01,marina,3,10.20.4.14,success,Kerberos,NtLmSsp
+2026-12-02T08:03:51Z,4625,WS-014,rafael,2,192.0.2.61,0xC000006A,Negotiate,User32
+2026-12-02T08:04:13Z,4624,WS-014,rafael,2,192.0.2.61,success,Negotiate,User32
+2026-12-02T09:17:22Z,4624,SRV-FS-01,svc_backup,5,,success,Negotiate,services.exe
+2026-12-02T09:17:23Z,4634,SRV-FS-01,svc_backup,5,,logoff,Negotiate,services.exe
+2026-12-02T10:32:08Z,4625,SRV-FS-01,unknown_user,3,203.0.113.88,0xC0000064,NTLM,NtLmSsp
+2026-12-02T10:35:41Z,4624,WS-014,marina,2,192.0.2.44,success,Negotiate,User32
