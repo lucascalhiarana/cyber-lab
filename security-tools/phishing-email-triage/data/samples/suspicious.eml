@@ -1,0 +1,14 @@
+From: Equipe de Segurança <seguranca@aurora.example>
+Reply-To: atualizacao@aurora-login.example
+To: funcionario@aurora.example
+Date: Mon, 7 Dec 2026 08:15:00 +0000
+Subject: Ação necessária: revise o acesso à sua conta
+Message-ID: <msg-001@aurora.example>
+Authentication-Results: mx.aurora.example; spf=fail; dkim=none; dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Detectamos uma pendência no seu acesso. Revise os dados até o fim do dia:
+https://aurora-login.example/confirmar
+
+Se você já fez essa revisão, ignore esta mensagem.

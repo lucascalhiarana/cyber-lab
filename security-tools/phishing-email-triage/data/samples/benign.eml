@@ -1,0 +1,11 @@
+From: Suporte de TI <suporte@aurora.example>
+To: funcionario@aurora.example
+Date: Mon, 7 Dec 2026 09:00:00 +0000
+Subject: Manutenção programada do portal
+Message-ID: <msg-002@aurora.example>
+Authentication-Results: mx.aurora.example; spf=pass; dkim=pass; dmarc=pass
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+O portal interno ficará indisponível hoje, das 18h às 18h30.
+Consulte os avisos na página interna da empresa.

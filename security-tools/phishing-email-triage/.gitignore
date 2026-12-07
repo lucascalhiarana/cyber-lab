@@ -1,0 +1,13 @@
+
+## `.gitignore`
+
+Se o repositório ainda não tiver um `.gitignore` na raiz, crie-o na pasta `phishing-email-triage/`:
+
+```gitignore
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.coverage
